@@ -1,0 +1,163 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+body{
+    margin: 0;
+    font-family: poppins, sans-serif;
+}
+
+nav{
+    background-color: #8B0000;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin-right: 20px;
+    font-size: 18px;
+}
+
+h1{
+    text-align: center;
+}
+
+p{
+    text-align: center;
+}
+.hero{
+    background-image: url("../images/background.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+}
+
+.hero h1{
+    font-size: 60px;
+    text-shadow: 2px 2px 5px black;
+}
+.hero p{
+    font-size: 24px;
+    text-shadow: 2px 2px 5px black;
+}
+
+button{
+    background-color: #8B0000;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+}
+button:hover{
+    background-color: orange;
+    color: white;
+}
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.card{
+    text-align:center;
+    border:1px solid #ddd;
+    padding:20px;
+}
+.card:hover{
+    transform: scale(1.05);
+}
+.card img{
+    width:250px;
+    height:180px;
+    object-fit:cover;
+    border-radius:10px;
+}
+footer{
+    background-color: #8B0000;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+.card img{
+    width:250px;
+    height:180px;
+    object-fit:cover;
+    border-radius:10px;
+}.contact{
+    text-align:center;
+    padding:50px;
+}
+
+form{
+    width:300px;
+    margin:auto;
+}
+
+input, textarea{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+}
+
+textarea{
+    height:100px;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #8B0000;
+    padding: 15px 40px;
+}
+
+.logo{
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    margin: 0;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 18px;
+}
+nav a:hover{
+    color: #FFD700;
+}
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+    }
+
+    .cards{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .hero h1{
+        font-size:40px;
+    }
+
+    .hero p{
+        font-size:18px;
+    }
+
+}
+.reviews{
+    text-align:center;
+    padding:50px;
+}
